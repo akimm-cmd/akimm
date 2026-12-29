@@ -1,7 +1,12 @@
 {
   "addons": {
     "{e04157fb-26e9-40f0-bf14-409b1b5967bb}": {
-      "updates": []
+      "updates": [
+        {
+          "version": "5.1.22",
+          "update_link": "https://raw.githubusercontent.com/akimm-cmd/akimm/main/SIGAS_Assist_5.1.22.xpi"
+        }
+      ]
     }
   }
 }
