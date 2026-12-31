@@ -1,6 +1,6 @@
 {
-  "ativo": true,
+  "ativo": false,
   "mensagem": ".",
-  "desinstalar": false
+  "desinstalar": true
 }
 
